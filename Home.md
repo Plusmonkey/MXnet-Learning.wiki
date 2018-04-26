@@ -7,4 +7,5 @@ DMLC News [链接](http://dmlc.ml)
 （二）mxnet 文档翻译：
 
    （1）Deep Learning System Design Concepts
-         [MXNet System Overview](https://github.com/Plusmonkey/MXnetLearning/blob/master/mxnet/MXNet%20System%20Architecture.md)
+         
+[MXNet System Overview](https://github.com/Plusmonkey/MXnetLearning/blob/master/mxnet/MXNet%20System%20Architecture.md)
