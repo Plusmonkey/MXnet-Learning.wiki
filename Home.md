@@ -10,12 +10,12 @@ DMLC News [链接](http://dmlc.ml)
          
 [MXNet System Overview](https://github.com/Plusmonkey/MXnet-Learning/blob/master/mxnet/MXNet%20System%20Architecture.md)
 
-    (2) [](https://github.com/Plusmonkey/MXnet-Learning/blob/master/mxnet/MXNet-%20%E4%B8%80%E4%B8%AA%E5%AF%B9%E4%BA%8E%E5%A4%8D%E6%9D%82%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E7%9A%84%E7%81%B5%E6%B4%BB%E6%9C%89%E6%95%88%E7%9A%84%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E5%BA%93.md)
+(2) [](https://github.com/Plusmonkey/MXnet-Learning/blob/master/mxnet/MXNet-%20%E4%B8%80%E4%B8%AA%E5%AF%B9%E4%BA%8E%E5%A4%8D%E6%9D%82%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E7%9A%84%E7%81%B5%E6%B4%BB%E6%9C%89%E6%95%88%E7%9A%84%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E5%BA%93.md)
 
-    (3) [](https://github.com/Plusmonkey/MXnet-Learning/blob/master/mxnet/Deep%20Learning%20Paogramming%20Style.md)
+(3) [](https://github.com/Plusmonkey/MXnet-Learning/blob/master/mxnet/Deep%20Learning%20Paogramming%20Style.md)
 
-    (4)[](https://github.com/Plusmonkey/MXnet-Learning/blob/master/mxnet/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E4%B8%AD%E7%9A%84%E5%86%85%E5%AD%98%E6%B6%88%E8%80%97%E4%BC%98%E5%8C%96.md)
+(4)[](https://github.com/Plusmonkey/MXnet-Learning/blob/master/mxnet/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E4%B8%AD%E7%9A%84%E5%86%85%E5%AD%98%E6%B6%88%E8%80%97%E4%BC%98%E5%8C%96.md)
 
-    (5)[](https://github.com/Plusmonkey/MXnet-Learning/blob/master/mxnet/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E4%BE%9D%E8%B5%96%E5%BC%95%E6%93%8E.md)
+(5)[](https://github.com/Plusmonkey/MXnet-Learning/blob/master/mxnet/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E4%BE%9D%E8%B5%96%E5%BC%95%E6%93%8E.md)
 
-    (6)[](https://github.com/Plusmonkey/MXnet-Learning/blob/master/mxnet/%E8%AE%BE%E8%AE%A1%E6%B4%9E%E5%AF%9F%E5%8A%9B.md)
+(6)[](https://github.com/Plusmonkey/MXnet-Learning/blob/master/mxnet/%E8%AE%BE%E8%AE%A1%E6%B4%9E%E5%AF%9F%E5%8A%9B.md)
